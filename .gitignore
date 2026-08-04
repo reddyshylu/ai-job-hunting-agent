@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+output/
+state.json
+profile/resume_master.md
+profile/*.pdf
+*.docx

@@ -1,0 +1,42 @@
+# Job search preferences. The agent reads this every run.
+# Edit anytime, or tell the bot "update my search" and change it here.
+
+search_keywords:
+  - "AI Engineer"
+  - "Machine Learning Engineer"
+  - "Data Scientist"
+  - "Data Analyst"
+  - "Clinical Data Analyst"
+  - "Healthcare Data Scientist"
+
+locations:
+  - "United States"        # combined with remote filter below
+  - "Richmond, Virginia"
+
+remote_ok: true
+onsite_ok_near: "Richmond, VA"
+willing_to_relocate: false
+
+needs_visa_sponsorship: false
+
+# jobs per keyword per day pulled from the scraper
+results_per_keyword: 15
+
+# how many top matches get a message + auto-tailored resume each morning
+top_matches_daily: 5
+auto_tailor_top: 3
+
+# free-text guidance injected into the scoring prompt
+candidate_notes: >
+  Transitioning from 7+ years of clinical research at VCU into applied AI/ML
+  engineering. MS in Decision Analytics (Dec 2025, GPA 3.9). Strongest fit:
+  RAG/LLM application roles, ML/data science roles, and healthcare
+  data/analytics roles where clinical domain expertise is a differentiator.
+  Prefers roles emphasizing Python, LangChain/RAG, evaluation, SQL, and
+  healthcare data. Entry to mid-level AI/ML roles are realistic targets;
+  senior clinical-data roles also viable.
+
+deal_breakers:
+  - "requires PhD"
+  - "requires 8+ years of ML engineering experience"
+  - "explicitly no remote and located far from Richmond, VA"
